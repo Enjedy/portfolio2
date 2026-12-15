@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>Enjedy Falisoa — Développeur web &amp; mobile à Madagascar | Sites dès 20 $</title>
-<meta name="description" content="Razafiarivony Enjedy Falisoa, développeur web et mobile et monteur vidéo à Madagascar. Création de site web dès 20 $, boutique en ligne, application mobile, montage vidéo TikTok, Reels et Shorts. Devis gratuit." />
+<title>Enjedy Falisoa — Développeur web &amp; mobile à Madagascar | Sites dès 50 000 Ar</title>
+<meta name="description" content="Razafiarivony Enjedy Falisoa, développeur web et mobile et monteur vidéo à Madagascar. Création de site web dès 50 000 Ar, boutique en ligne, application mobile, montage vidéo TikTok, Reels et Shorts. Devis gratuit." />
 <meta name="keywords" content="développeur web Madagascar, création site web Madagascar, développeur mobile Antananarivo, boutique en ligne Madagascar, montage vidéo TikTok, Enjedy Falisoa" />
 <meta name="author" content="Razafiarivony Enjedy Falisoa" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Enjedy Falisoa — Développeur web &amp; mobile à Madagascar" />
-<meta property="og:description" content="Sites web dès 20 $, boutiques en ligne, applications mobiles et montages vidéo. Devis gratuit, réponse rapide." />
+<meta property="og:description" content="Sites web dès 50 000 Ar, boutiques en ligne, applications mobiles et montages vidéo. Devis gratuit, réponse rapide." />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Razafiarivony Enjedy Falisoa","jobTitle":"Développeur web et mobile, monteur vidéo","email":"falisoaenjedy@gmail.com","address":{"@type":"PostalAddress","addressCountry":"MG"},"url":"https://enjedy.github.io/Portfolio/","sameAs":["https://www.instagram.com/razenjedy/"]}
 </script>
@@ -48,249 +48,351 @@ h1,h2,h3{font-family:"Sora",system-ui,sans-serif;line-height:1.12;margin:0;lette
 p{margin:0}
 a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
+button,select,input,textarea{min-height:44px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
 
 /* ---------- top bar ---------- */
 .topbar{
-  position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  position:sticky;top:0;z-index:50;
   background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
   border-bottom:1px solid var(--line);
 }
 .topbar-in{display:flex;align-items:center;gap:14px;padding:10px 0}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1;min-width:0}
-.brand-mark{width:42px;height:42px;flex:none;border-radius:12px;display:grid;place-items:center;
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Sora",sans-serif;font-weight:800;font-size:1.05rem;min-height:44px}
+.brand-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;display:grid;place-items:center;
   background:var(--hero-bg);color:var(--lime);font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.95rem;
-  border:1px solid rgba(184,230,46,.25)}
+}
 .brand small{display:block;font-family:"Public Sans",sans-serif;font-weight:600;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
-.nav{display:flex;align-items:center;gap:4px}
-.nav a{text-decoration:none;font-weight:700;font-size:.9rem;padding:9px 12px;border-radius:999px;color:var(--muted)}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:.94rem;padding:10px 12px;border-radius:10px;min-height:44px;display:inline-flex;align-items:center}
 .nav a:hover{background:var(--surface2)}
 .lang-toggle{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;flex:none;background:var(--surface)}
 .lang-toggle button{border:0;background:transparent;padding:0 14px;min-height:40px;font-weight:700;font-size:.85rem;cursor:pointer;color:var(--muted)}
 .lang-toggle button[aria-pressed="true"]{background:var(--green);color:var(--green-ink)}
-
-.wrap{width:min(1160px,92vw);margin-inline:auto}
-.section{padding:78px 0}
-.eyebrow{font-family:"JetBrains Mono",monospace;font-size:.78rem;color:var(--green);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:999px;
-  font-weight:800;text-decoration:none;border:0;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
-.btn:hover{transform:translateY(-2px)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  min-height:50px;padding:12px 24px;border-radius:999px;border:0;cursor:pointer;
+  font-weight:700;font-size:1rem;text-decoration:none;text-align:center;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:active{transform:scale(.97)}
 .btn-primary{background:var(--green);color:var(--green-ink);box-shadow:0 10px 26px rgba(12,122,76,.32)}
+.btn-primary:hover{transform:translateY(-2px)}
 .btn-lime{background:var(--lime);color:#16210a;box-shadow:0 10px 26px rgba(150,200,30,.30)}
+.btn-lime:hover{transform:translateY(-2px)}
 .btn-ghost{background:transparent;color:var(--hero-ink);border:1.5px solid rgba(255,255,255,.35)}
 .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
 .btn-outline{background:var(--surface);color:var(--ink);border:1.5px solid var(--line)}
 .btn-outline:hover{border-color:var(--green);color:var(--green)}
+.top-cta{flex:none}
 
 /* ---------- hero ---------- */
 .hero{background:var(--hero-bg);color:var(--hero-ink);overflow:hidden;position:relative}
-.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(700px 420px at 82% 20%,rgba(184,230,46,.14),transparent 62%),
-             radial-gradient(600px 500px at 8% 90%,rgba(12,122,76,.20),transparent 60%);
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:radial-gradient(rgba(184,230,46,.14) 1.2px,transparent 1.3px);
+  background-size:26px 26px;
   mask-image:linear-gradient(115deg,transparent 40%,#000 90%);
   -webkit-mask-image:linear-gradient(115deg,transparent 40%,#000 90%);
 }
-.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding:74px 0 66px}
-.hero h1{font-size:clamp(2.25rem,5.2vw,4.3rem);letter-spacing:-.03em}
-.hero h1 .hl{color:var(--lime)}
+.hero-in{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding:64px 0 56px;align-items:center}
 .avail{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(184,230,46,.45);color:var(--lime);
-  font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:700;padding:7px 13px;border-radius:999px;margin-bottom:22px}
+  border-radius:999px;padding:7px 15px;font-size:.86rem;font-weight:700;margin-bottom:22px}
 .avail .dot{width:9px;height:9px;border-radius:50%;background:var(--lime);animation:pulse 1.8s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35;transform:scale(.75)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(184,230,46,.55)}50%{box-shadow:0 0 0 7px rgba(184,230,46,0)}}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4rem);font-weight:800}
+.hero h1 .hl{color:var(--lime)}
+.hero h1 .hl2{color:#ff8a5c}
 .hero-sub{margin-top:20px;font-size:clamp(1.02rem,1.6vw,1.18rem);color:var(--hero-muted);max-width:34em}
 .hero-sub strong{color:var(--hero-ink)}
-.price-chip{margin-top:28px;display:inline-flex;align-items:baseline;gap:8px;flex-wrap:wrap;
-  border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);padding:11px 17px;border-radius:14px}
+.price-chip{
+  display:inline-flex;align-items:baseline;gap:10px;margin-top:26px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);
+  border-radius:16px;padding:13px 20px;
+}
 .price-chip .from{font-size:.9rem;color:var(--hero-muted);font-weight:600}
 .price-chip .amount{font-family:"Sora",sans-serif;font-weight:800;font-size:1.55rem;color:var(--lime);white-space:nowrap}
 .price-chip .per{font-size:.88rem;color:var(--hero-muted)}
-.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:13px;margin-top:28px}
 .hero-note{margin-top:16px;font-size:.9rem;color:var(--hero-muted)}
-.stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:38px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
-.stat b{display:block;font-family:"Sora",sans-serif;font-size:1.65rem;color:var(--hero-ink);line-height:1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px;position:relative}
+.stat{border-top:2px solid rgba(255,255,255,.16);padding-top:14px}
+.stat b{font-family:"Sora",sans-serif;font-size:1.9rem;font-weight:800;display:block;line-height:1}
 .stat b .plus{color:var(--lime)}
 .stat span{font-size:.86rem;color:var(--hero-muted);font-weight:600}
 
-.hero-visual{display:grid;gap:20px}
-.mock-browser{border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;background:#121b17;box-shadow:0 30px 70px rgba(0,0,0,.38)}
+/* hero visual : mockups */
+.hero-visual{position:relative;min-height:440px}
+.mock-browser{
+  position:absolute;inset:0 auto auto 0;width:88%;
+  background:#101a13;border:1px solid rgba(255,255,255,.16);border-radius:18px;overflow:hidden;
+  box-shadow:0 30px 60px rgba(0,0,0,.5);transform:rotate(-1.6deg);
+}
 .mock-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;background:rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.09)}
 .mock-bar i{width:11px;height:11px;border-radius:50%;display:block}
 .mock-bar i:nth-child(1){background:#ff5f57}.mock-bar i:nth-child(2){background:#febc2e}.mock-bar i:nth-child(3){background:#28c840}
 .mock-url{margin-left:8px;font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--hero-muted);
-  background:rgba(255,255,255,.06);padding:4px 10px;border-radius:999px}
-.mock-body{padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.mock-card{min-height:190px;border-radius:13px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;
-  font-weight:800;font-size:1.05rem;position:relative;overflow:hidden}
-.mock-card span{position:relative;z-index:1;font-size:.74rem;color:#fff;background:rgba(0,0,0,.22);border-radius:999px;padding:4px 11px;align-self:flex-start}
+  background:rgba(255,255,255,.07);border-radius:7px;padding:4px 11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock-body{padding:22px}
+.mock-tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:#16210a;background:var(--lime);border-radius:999px;padding:4px 11px}
+.mock-title{font-family:"Sora",sans-serif;font-weight:800;font-size:1.5rem;line-height:1.18;margin-top:13px;color:#f2f6ef}
+.mock-line{height:9px;border-radius:5px;background:rgba(255,255,255,.16);margin-top:11px}
+.mock-line.short{width:62%}
+.mock-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.mock-card{border-radius:12px;padding:12px;min-height:76px;display:flex;flex-direction:column;justify-content:flex-end;gap:3px}
+.mock-card b{font-size:.8rem;color:#fff;line-height:1.25}
+.mock-card span{font-size:.68rem;color:rgba(255,255,255,.85)}
 .mc1{background:linear-gradient(160deg,#14684a,#0a3d2c)}
 .mc2{background:linear-gradient(160deg,#c2541f,#7c2d10)}
 .mc3{background:linear-gradient(160deg,#1d5f7a,#103a4d)}
-.mock-cta{grid-column:1/-1;display:inline-flex;margin-top:18px;background:var(--lime);color:#16210a;font-weight:800;font-size:.85rem;
-  padding:12px 16px;border-radius:10px;justify-content:center}
-.phone-row{display:flex;justify-content:center;gap:18px}
-.phone{width:140px;aspect-ratio:9/16;border:6px solid #1c2721;border-radius:22px;overflow:hidden;box-shadow:0 25px 55px rgba(0,0,0,.35)}
+.mock-cta{display:inline-flex;margin-top:18px;background:var(--lime);color:#16210a;font-weight:800;font-size:.85rem;
+  border-radius:999px;padding:9px 18px}
+.mock-phone{
+  position:absolute;right:0;bottom:0;width:158px;
+  background:#0a0f0c;border:2px solid rgba(255,255,255,.22);border-radius:28px;padding:12px 12px 16px;
+  box-shadow:0 30px 60px rgba(0,0,0,.55);transform:rotate(3deg);
+}
+.mock-phone .notch{width:52px;height:5px;border-radius:3px;background:rgba(255,255,255,.25);margin:0 auto 12px}
 .phone-play{aspect-ratio:4/5;border-radius:16px;background:linear-gradient(165deg,#e4572e,#8f2f0e 70%);
-  display:grid;place-items:center;color:#fff;font-weight:900;font-size:2rem}
-.phone-sub{text-align:center;padding:9px 5px;font-size:.68rem;color:var(--hero-muted);background:#101814}
+  display:grid;place-items:center;position:relative;overflow:hidden}
+.phone-play::after{content:"";position:absolute;inset:auto -30% -55% -30%;height:80%;border-radius:50%;background:rgba(255,255,255,.16)}
+.phone-play svg{width:44px;height:44px;position:relative;z-index:1}
+.phone-cap{margin-top:11px;font-size:.72rem;font-weight:700;color:#eef4ee;line-height:1.35}
+.phone-sub{font-size:.66rem;color:var(--hero-muted)}
+.float-badge{
+  position:absolute;left:-6px;bottom:26px;background:#f6f9f2;color:#14201a;border-radius:14px;
+  padding:11px 16px;box-shadow:0 18px 38px rgba(0,0,0,.4);transform:rotate(-2deg);
+}
+.float-badge b{font-family:"Sora",sans-serif;display:block;font-size:.95rem;line-height:1.2}
+.float-badge span{font-size:.78rem;color:#55615a;font-weight:600}
 
-/* ---------- marquee ---------- */
+/* marquee */
 .marquee{background:var(--lime);color:#16210a;overflow:hidden;padding:11px 0}
 .marquee-track{display:flex;gap:0;width:max-content;animation:scroll 26s linear infinite}
-.marquee-track span{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.82rem;text-transform:uppercase;
-  letter-spacing:.06em;padding:0 26px;white-space:nowrap;display:inline-flex;align-items:center;gap:52px}
-.marquee-track span::after{content:"✦"}
+.marquee-track span{font-family:"Sora",sans-serif;font-weight:700;font-size:.98rem;padding:0 18px;white-space:nowrap;display:inline-flex;align-items:center;gap:36px}
+.marquee-track span::after{content:"✦";font-size:.8rem}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
-/* ---------- section heads ---------- */
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+/* ---------- sections ---------- */
+section{padding:76px 0}
+.sec-head{max-width:720px;margin-bottom:42px}
 .sec-kicker{font-family:"JetBrains Mono",monospace;font-size:.82rem;font-weight:700;color:var(--green);letter-spacing:.06em;text-transform:uppercase}
-.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.8rem);margin-top:8px}
+.sec-head h2{font-size:clamp(1.75rem,3.6vw,2.5rem);font-weight:800;margin-top:10px}
 .sec-head p{margin-top:14px;color:var(--muted);font-size:1.05rem}
-.sec-head p{max-width:44em}
 
-/* ---------- services ---------- */
-.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.service{position:relative;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
-  padding:26px;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+/* services */
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.service{
+  background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);
+  padding:30px;display:flex;flex-direction:column;gap:0;position:relative;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
 .service:hover{transform:translateY(-4px);border-color:var(--green);box-shadow:var(--shadow)}
 .service.featured{border-color:var(--green);box-shadow:var(--shadow)}
 .service .flag{position:absolute;top:-14px;right:22px;background:var(--red);color:#fff;font-size:.78rem;font-weight:800;
-  padding:5px 12px;border-radius:999px;box-shadow:0 8px 18px rgba(228,87,46,.25)}
+  border-radius:999px;padding:5px 14px;letter-spacing:.02em}
 .service-icon{width:54px;height:54px;border-radius:15px;display:grid;place-items:center;background:var(--surface2);color:var(--green);margin-bottom:18px}
 .service-icon svg{width:27px;height:27px}
-.service h3{font-size:1.16rem}
+.service h3{font-size:1.32rem;font-weight:700}
 .service .desc{color:var(--muted);margin-top:9px}
-.service ul{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px}
-.service li{display:flex;gap:9px;font-size:.92rem;font-weight:600}
+.service ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:9px}
+.service li{display:flex;gap:10px;align-items:flex-start;font-size:.96rem}
 .service li svg{width:19px;height:19px;flex:none;color:var(--green);margin-top:3px}
-.service-price{margin-top:22px;padding-top:18px;border-top:1.5px solid var(--line)}
+.service-foot{margin-top:auto;padding-top:24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .service-price .from{display:block;font-size:.8rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .service-price .amount{font-family:"Sora",sans-serif;font-weight:800;font-size:1.5rem;color:var(--green);line-height:1.15}
 .service-price .amount.small{font-size:1.18rem}
+.service .btn{min-height:48px;padding:11px 20px;font-size:.95rem}
 
-/* ---------- projects ---------- */
+/* projects */
 .projects-sec{background:var(--surface);border-block:1.5px solid var(--line)}
-.filters{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 28px}
-.filter-btn{border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:0 19px;min-height:44px;
-  font-weight:700;font-size:.93rem;cursor:pointer;color:var(--muted);transition:all .16s ease}
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:32px}
+.filter-btn{
+  border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:0 19px;min-height:44px;
+  font-weight:700;font-size:.93rem;cursor:pointer;color:var(--muted);transition:all .16s ease;
+}
 .filter-btn:hover{border-color:var(--green);color:var(--green)}
 .filter-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.project{border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg);
-  transition:transform .16s ease,box-shadow .16s ease;display:flex;flex-direction:column}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project{
+  border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--bg);
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
 .project:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.project[hidden]{display:none}
-.art{height:185px;position:relative;overflow:hidden;background:#122017}
-.art::before{content:"";position:absolute;inset:0;background-size:cover}
-.art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 20%,rgba(6,15,10,.55))}
-.art span{position:absolute;z-index:2;bottom:16px;left:18px;color:#fff;font-family:"Sora",sans-serif;font-weight:800;font-size:1.15rem;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.project.hide{display:none}
+.art{height:178px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
+.art .art-label{font-family:"Sora",sans-serif;font-weight:800;color:#fff;font-size:1.28rem;line-height:1.15;position:relative;z-index:2;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .art .art-year{position:absolute;top:14px;right:14px;z-index:2;background:rgba(0,0,0,.35);color:#fff;
-  font-size:.75rem;font-weight:700;border-radius:999px;padding:4px 10px}
+  font-family:"JetBrains Mono",monospace;font-size:.72rem;font-weight:700;border-radius:999px;padding:4px 11px}
 .art .art-new{position:absolute;top:14px;left:14px;z-index:2;background:var(--lime);color:#16210a;
-  font-size:.75rem;font-weight:800;border-radius:999px;padding:4px 10px}
+  font-size:.72rem;font-weight:800;border-radius:999px;padding:4px 11px;text-transform:uppercase;letter-spacing:.04em}
+.art::before{content:"";position:absolute;inset:0}
 .art-touring::before{background:linear-gradient(150deg,#177a52,#0a3d2c 72%)}
+.art-touring::after{content:"";position:absolute;right:-46px;top:-46px;width:170px;height:170px;border-radius:50%;
+  border:26px solid rgba(184,230,46,.35)}
 .art-singci::before{background:linear-gradient(150deg,#1d5f7a,#0e3049 75%)}
-.art-video::before{background:repeating-linear-gradient(45deg,#b02a4a 0 28px,#7a1d37 28px 56px)}
-.art-madaeyes::before{background:linear-gradient(150deg,#c2541f,#712a0e 78%)}
+.art-singci::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.28) 1.6px,transparent 1.7px);background-size:22px 22px}
 .art-overdrive::before{background:repeating-linear-gradient(-48deg,#23272b 0 26px,#2e3339 26px 52px)}
-.art-festikids::before{background:linear-gradient(150deg,#febc2e 0 34px,transparent 34px 62px),linear-gradient(150deg,#7a3d9e,#47205f 78%)}
-.project-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.art-overdrive::after{content:"";position:absolute;left:0;right:0;bottom:44px;height:7px;
+  background:repeating-linear-gradient(90deg,#febc2e 0 34px,transparent 34px 62px)}
+.art-madaeyes::before{background:linear-gradient(150deg,#c2541f,#712a0e 78%)}
+.art-madaeyes::after{content:"";position:absolute;right:26px;top:30px;width:74px;height:74px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,#fff 0 16%,#2b1a10 17% 34%,rgba(255,255,255,.85) 35% 46%,transparent 47%)}
+.art-festikids::before{background:linear-gradient(150deg,#7a3d9e,#47205f 78%)}
+.art-festikids::after{content:"";position:absolute;inset:0;
+  background-image:radial-gradient(rgba(255,220,90,.75) 3px,transparent 3.6px),radial-gradient(rgba(120,220,255,.7) 2.4px,transparent 3px);
+  background-size:52px 52px,38px 38px;background-position:6px 10px,24px 30px}
+.art-video::before{background:linear-gradient(150deg,#b02a4a,#5c1226 78%)}
+.art-video::after{content:"▶";position:absolute;right:24px;top:38px;font-size:3rem;color:rgba(255,255,255,.85);line-height:1}
+.project-body{padding:22px;display:flex;flex-direction:column;flex:1}
 .project-cat{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.06em}
-.project h3{font-size:1.12rem;margin-top:7px}
+.project h3{font-size:1.18rem;font-weight:700;margin-top:7px}
 .project .desc{color:var(--muted);font-size:.95rem;margin-top:8px}
 .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
 .tag{font-size:.78rem;font-weight:700;background:var(--surface2);border-radius:999px;padding:4px 11px;color:var(--ink)}
-.want-btn{margin-top:auto;align-self:flex-start;background:none;border:0;padding:8px 0;min-height:44px;cursor:pointer;font-weight:800;color:var(--green);
-  display:inline-flex;align-items:center;gap:7px}
-.want-btn:hover{text-decoration:underline}
+.project .want{margin-top:auto;padding-top:20px}
+.project .want button{
+  background:none;border:0;padding:8px 0;min-height:44px;cursor:pointer;font-weight:800;color:var(--green);
+  display:inline-flex;align-items:center;gap:7px;font-size:.95rem;
+}
+.project .want button:hover{gap:12px}
+.project .want button{transition:gap .18s ease}
 
-/* ---------- process / about ---------- */
-.process-about{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:start}
+/* process + about */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.steps{display:grid;gap:0}
 .step{display:flex;gap:20px;padding:22px 0;border-bottom:1.5px solid var(--line)}
-.step:first-child{padding-top:0}
+.step:first-child{padding-top:4px}
 .step-num{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.95rem;color:var(--green);
   border:1.5px solid var(--green);border-radius:50%;width:44px;height:44px;flex:none;display:grid;place-items:center}
-.step h4{margin:0;font-size:1.05rem}
+.step h3{font-size:1.12rem;font-weight:700}
 .step p{color:var(--muted);margin-top:5px;font-size:.97rem}
 .about-card{background:var(--hero-bg);color:var(--hero-ink);border-radius:24px;padding:34px}
-.about-card h3{font-size:1.55rem}
+.about-card h3{font-size:1.45rem;font-weight:800}
 .about-card p{color:var(--hero-muted);margin-top:13px}
 .about-card p strong{color:var(--hero-ink)}
-.edu{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);display:grid;gap:7px}
-.edu b{font-size:.95rem}
+.edu{display:grid;gap:12px;margin-top:24px}
+.edu div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:14px;padding:15px 18px}
+.edu b{display:block;font-size:.98rem}
 .edu span{font-size:.88rem;color:var(--hero-muted)}
+.skills{margin-top:64px}
+.skills h3{font-size:1.3rem;font-weight:700;margin-bottom:20px}
+.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .skill-group{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:24px}
 .skill-group h4{margin:0 0 15px;font-family:"JetBrains Mono",monospace;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--green)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-weight:600;font-size:.9rem;background:var(--surface2);border-radius:999px;padding:7px 14px}
 
-/* ---------- faq ---------- */
+/* faq */
 .faq-sec{background:var(--surface);border-block:1.5px solid var(--line)}
-.faq-grid{display:grid;grid-template-columns:.6fr 1.4fr;gap:40px}
+.faq-list{max-width:820px;display:grid;gap:13px}
 details{background:var(--bg);border:1.5px solid var(--line);border-radius:16px;padding:4px 22px}
-details+details{margin-top:12px}
-summary{cursor:pointer;font-weight:800;padding:17px 0;list-style:none;display:flex;justify-content:space-between;gap:15px;align-items:center}
+summary{cursor:pointer;font-weight:700;font-family:"Sora",sans-serif;font-size:1.02rem;padding:15px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:1.4rem;color:var(--green);flex:none;line-height:1}
-details[open] summary::after{content:"−"}
+details[open] summary::after{content:"–"}
 details p{color:var(--muted);padding:0 0 19px;max-width:62em}
 
-/* ---------- contact ---------- */
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.contact-card{background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius);padding:26px}
-.contact-card h3{font-size:1.25rem}
-.contact-card .lead{color:var(--muted);margin-top:8px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
-label{display:block;font-weight:700;font-size:.85rem;margin-bottom:6px}
-input,select,textarea{width:100%;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;min-height:46px}
-textarea{min-height:120px;resize:vertical;margin-top:14px}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
-.form-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.direct{display:grid;gap:10px;margin-top:18px}
-.direct-btn{display:flex;align-items:center;gap:15px;text-decoration:none;background:var(--surface);border:1.5px solid var(--line);
-  border-radius:15px;padding:14px 16px;transition:transform .16s ease,border-color .16s ease}
-.direct-btn:hover{border-color:var(--green);transform:translateY(-2px)}
-.direct-btn svg{width:24px;height:24px;color:var(--green);flex:none}
-.direct-btn b{display:block;font-size:.95rem}
-.direct-btn small{color:var(--muted)}
-.toast{position:fixed;z-index:100;left:50%;bottom:22px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);
-  padding:11px 18px;border-radius:999px;font-weight:700;opacity:0;pointer-events:none;transition:.2s ease;box-shadow:var(--shadow)}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-
-/* ---------- footer / whatsapp ---------- */
-footer{border-top:1.5px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
-.foot-in{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;
-  display:grid;place-items:center;background:#25d366;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.28);transition:transform .16s ease}
-.wa-float:hover{transform:scale(1.07)}
-.wa-float svg{width:30px;height:30px}
-[data-en]{transition:opacity .12s ease}
-
-/* ---------- responsive ---------- */
-@media(max-width:980px){
-  .hero-in{grid-template-columns:1fr;padding-top:54px}
-  .hero-visual{max-width:560px}
-  .services-grid{grid-template-columns:repeat(2,1fr)}
-  .projects-grid{grid-template-columns:repeat(2,1fr)}
-  .process-about{grid-template-columns:1fr}
-  .faq-grid{grid-template-columns:1fr}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
+.contact-direct{display:grid;gap:13px;margin-top:26px}
+.direct-btn{
+  display:flex;align-items:center;gap:15px;background:var(--surface);border:1.5px solid var(--line);
+  border-radius:16px;padding:16px 19px;text-decoration:none;min-height:64px;
+  transition:border-color .16s ease,transform .16s ease;
 }
-@media(max-width:680px){
-  body{--bottom-padding:0px}
+.direct-btn:hover{border-color:var(--green);transform:translateY(-2px)}
+.direct-btn .ic{width:44px;height:44px;border-radius:12px;background:var(--surface2);color:var(--green);display:grid;place-items:center;flex:none}
+.direct-btn .ic svg{width:22px;height:22px}
+.direct-btn b{display:block;line-height:1.3}
+.direct-btn span{font-size:.88rem;color:var(--muted)}
+.direct-btn .arrow{margin-left:auto;color:var(--green);font-weight:800}
+.form-card{background:var(--surface);border:1.5px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}
+.form-card h3{font-size:1.35rem;font-weight:800}
+.form-card .sub{color:var(--muted);margin-top:8px;font-size:.96rem}
+form{display:grid;gap:16px;margin-top:24px}
+.field label{display:block;font-weight:700;font-size:.92rem;margin-bottom:7px}
+.field input,.field select,.field textarea{
+  width:100%;border:1.5px solid var(--line);border-radius:13px;background:var(--bg);
+  padding:13px 15px;font-size:1rem;outline:none;transition:border-color .15s ease;
+}
+.field textarea{min-height:118px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px}
+.form-actions .btn{flex:1 1 200px}
+.copy-feedback{font-size:.92rem;font-weight:700;color:var(--green);min-height:1.4em}
+.form-note{font-size:.87rem;color:var(--muted)}
+
+footer{background:var(--hero-bg);color:var(--hero-muted);padding:44px 0 110px}
+.footer-in{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between}
+footer .fbrand{font-family:"Sora",sans-serif;font-weight:800;color:var(--hero-ink);font-size:1.05rem}
+footer a{color:var(--lime);text-decoration:none;font-weight:600;padding:8px 4px;display:inline-block;min-height:36px}
+footer .flinks{display:flex;gap:18px;flex-wrap:wrap}
+
+/* mobile sticky CTA */
+.mobile-cta{
+  display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:10px;
+  padding:11px 14px calc(11px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:color-mix(in srgb,var(--surface) 92%,transparent);
+  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border-top:1.5px solid var(--line);
+}
+.mobile-cta .btn{flex:1;min-height:52px;padding:12px 10px;font-size:.97rem}
+.btn-wa{background:#1faa55;color:#fff;box-shadow:0 10px 26px rgba(31,170,85,.32)}
+.btn-wa:hover{transform:translateY(-2px);background:#178a44}
+.btn-wa svg{width:21px;height:21px;flex:none}
+.wa-top{flex:none}
+.direct-btn .ic.wa-ic{background:#1faa55;color:#fff}
+.wa-float{
+  display:none;position:fixed;right:16px;z-index:61;width:58px;height:58px;border-radius:50%;
+  background:#1faa55;color:#fff;place-items:center;text-decoration:none;
+  box-shadow:0 14px 32px rgba(31,170,85,.45);
+  bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+}
+.wa-float svg{width:30px;height:30px}
+.wa-float:active{transform:scale(.94)}
+@media (max-width:760px){.wa-top{display:none}}
+@media (max-width:640px){.wa-float{display:grid}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero-in{grid-template-columns:1fr;gap:52px;padding:48px 0 48px}
+  .hero-visual{min-height:400px;max-width:560px}
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col,.contact-grid{grid-template-columns:1fr;gap:44px}
+  .skill-groups{grid-template-columns:1fr 1fr}
   .nav{display:none}
-  .section{padding:60px 0}
-  .hero-in{padding:42px 0 50px;gap:34px}
-  .hero-ctas .btn{flex:1;min-width:170px}
-  .mock-body{grid-template-columns:1fr}
-  .services-grid,.projects-grid,.contact-grid{grid-template-columns:1fr}
-  .form-row{grid-template-columns:1fr}
-  .stats{gap:20px}
-  .stat b{font-size:1.4rem}
-  .phone{width:120px}
-  .price-chip{width:100%}
+}
+@media (max-width:640px){
+  section{padding:56px 0}
+  .wrap{width:calc(100% - 32px)}
+  .top-cta{display:none}
+  .brand small{display:none}
+  .stats{grid-template-columns:repeat(2,1fr);gap:20px 14px}
+  .services-grid,.projects-grid,.skill-groups,.form-row{grid-template-columns:1fr}
+  .hero-visual{min-height:360px}
+  .mock-phone{width:128px}
+  .float-badge{bottom:8px}
+  .hero-ctas .btn{flex:1 1 100%}
+  .mobile-cta{display:flex}
+  footer{padding-bottom:150px}
+  .form-card{padding:24px 20px}
+  .service{padding:26px 22px}
 }
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .marquee-track{animation:none}
+  .avail .dot{animation:none}
+  *{transition:none !important}
 }
 </style>
 </head>
@@ -300,19 +402,20 @@ footer{border-top:1.5px solid var(--line);padding:28px 0;color:var(--muted);font
   <div class="wrap topbar-in">
     <a class="brand" href="#top" aria-label="Enjedy Falisoa — accueil">
       <span class="brand-mark">EF</span>
-      <span>Enjedy Falisoa<small data-en="Web & mobile developer">Développeur web &amp; mobile</small></span>
+      <span>Enjedy Falisoa<small data-en="Web &amp; mobile developer · Madagascar">Développeur web &amp; mobile · Madagascar</small></span>
     </a>
-    <nav class="nav" aria-label="Navigation">
+    <nav class="nav" aria-label="Navigation principale">
       <a href="#services" data-en="Services">Services</a>
       <a href="#realisations" data-en="Work">Réalisations</a>
       <a href="#apropos" data-en="About">À propos</a>
-      <a href="#faq" data-en="FAQ">FAQ</a>
-      <a href="#contact" data-en="Contact">Contact</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <div class="lang-toggle" role="group" aria-label="Language">
-      <button type="button" data-lang="fr" aria-pressed="true">FR</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <div class="lang-toggle" role="group" aria-label="Langue / Language">
+      <button type="button" id="lang-fr" aria-pressed="true">FR</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
     </div>
+    <a class="btn btn-wa wa-top wa-link" href="https://wa.me/261352026365?text=Bonjour%20Enjedy%2C%20je%20viens%20de%20votre%20portfolio%20et%20je%20cherche%20un%20d%C3%A9veloppeur%20pour..." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg><span>WhatsApp</span></a>
+    <a class="btn btn-primary top-cta" href="#contact" data-en="Get a free quote">Devis gratuit</a>
   </div>
 </header>
 
@@ -332,7 +435,7 @@ footer{border-top:1.5px solid var(--line);padding:28px 0;color:var(--muted);font
         </p>
         <div class="price-chip">
           <span class="from" data-en="Website from">Site web dès</span>
-          <span class="amount">20 $</span>
+          <span class="amount">50 000 Ar</span>
           <span class="per" data-en="· free quote, no commitment">· devis gratuit, sans engagement</span>
         </div>
         <div class="hero-ctas">
@@ -350,141 +453,202 @@ footer{border-top:1.5px solid var(--line);padding:28px 0;color:var(--muted);font
 
       <div class="hero-visual" aria-hidden="true">
         <div class="mock-browser">
-          <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">enjedy.dev</span></div>
+          <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">madagascar-touring-company</span></div>
           <div class="mock-body">
-            <div class="mock-card mc1">Site web<span>Vitrine</span></div>
-            <div class="mock-card mc2">Boutique<span>E-commerce</span></div>
-            <div class="mock-card mc3">Application<span>Mobile</span></div>
-            <div class="mock-cta">Lancer mon projet →</div>
+            <span class="mock-tag" data-en="Latest project">Réalisation récente</span>
+            <div class="mock-title">Madagascar<br/>Touring Company</div>
+            <div class="mock-line"></div>
+            <div class="mock-line short"></div>
+            <div class="mock-cards">
+              <div class="mock-card mc1"><b>Nosy Be</b><span data-en="Beaches">Plages</span></div>
+              <div class="mock-card mc2"><b>Allée des Baobabs</b><span data-en="Sunset">Coucher de soleil</span></div>
+              <div class="mock-card mc3"><b>Tsingy</b><span data-en="Adventure">Aventure</span></div>
+            </div>
+            <span class="mock-cta" data-en="Request a quote on WhatsApp">Demander un devis WhatsApp</span>
           </div>
         </div>
-        <div class="phone-row">
-          <div class="phone"><div class="phone-play">▶</div><div class="phone-sub">TikTok · Reels · Shorts</div></div>
-          <div class="phone" style="transform:translateY(18px)"><div class="phone-play" style="background:linear-gradient(165deg,#0c7a4c,#0a3324)">EF</div><div class="phone-sub">Apps &amp; websites</div></div>
+        <div class="mock-phone">
+          <div class="notch"></div>
+          <div class="phone-play">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5.5v13l11-6.5z"/></svg>
+          </div>
+          <div class="phone-cap">TikTok · Reels · Shorts</div>
+          <div class="phone-sub" data-en="Video editing">Montage vidéo</div>
+        </div>
+        <div class="float-badge">
+          <b data-en="100% responsive">100 % responsive</b>
+          <span data-en="Phone, tablet &amp; computer">Téléphone, tablette &amp; ordinateur</span>
         </div>
       </div>
     </div>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
   </div>
 
-  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
-
   <!-- ============ SERVICES ============ -->
-  <section class="section" id="services">
+  <section id="services">
     <div class="wrap">
-      <div class="sec-head">
-        <div><div class="sec-kicker" data-en="What I do">Ce que je fais</div><h2 data-en="Services built to get you clients">Des services qui vous amènent des clients</h2></div>
-        <p data-en="From a simple showcase site to an online shop, a mobile app or short-form video — everything is clear, fast and made for real use.">D’un simple site vitrine à une boutique en ligne, une application mobile ou une vidéo courte — tout est clair, rapide et pensé pour un usage réel.</p>
+      <div class="sec-head reveal">
+        <div class="sec-kicker" data-en="Services &amp; pricing">Services &amp; tarifs</div>
+        <h2 data-en="What I can build for you">Ce que je peux créer pour vous</h2>
+        <p data-en="Clear starting prices, a free quote before any commitment, and a result designed to turn visitors into customers.">Des prix de départ clairs, un devis gratuit avant tout engagement, et un résultat pensé pour transformer vos visiteurs en clients.</p>
       </div>
-      <div class="services-grid" id="servicesGrid"></div>
+      <div class="services-grid" id="services-grid"></div>
     </div>
   </section>
 
   <!-- ============ PROJECTS ============ -->
-  <section class="section projects-sec" id="realisations">
+  <section id="realisations" class="projects-sec">
     <div class="wrap">
-      <div class="sec-head">
-        <div><div class="sec-kicker" data-en="Selected work">Réalisations</div><h2 data-en="A few projects, real results">Quelques projets, des résultats concrets</h2></div>
-        <p data-en="Each project is built around a real need. Tap “I want something like this” to start your request.">Chaque projet part d’un besoin réel. Cliquez sur « Je veux quelque chose comme ça » pour lancer votre demande.</p>
+      <div class="sec-head reveal">
+        <div class="sec-kicker" data-en="Selected work">Réalisations</div>
+        <h2 data-en="Recent projects">Des projets récents, du concret</h2>
+        <p data-en="From a travel agency website with WhatsApp quote requests to a citizen-reporting app and short-form video editing.">Du site d’une agence de voyage avec demande de devis par WhatsApp à une application de signalement citoyen, en passant par le montage vidéo court.</p>
       </div>
-      <div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
-      <div class="projects-grid" id="projectsGrid"></div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrer les réalisations"></div>
+      <div class="projects-grid" id="projects-grid"></div>
     </div>
   </section>
 
   <!-- ============ PROCESS + ABOUT ============ -->
-  <section class="section" id="apropos">
-    <div class="wrap process-about">
-      <div>
-        <div class="sec-head" style="margin-bottom:8px"><div><div class="sec-kicker" data-en="How it works">Comment ça marche</div><h2 data-en="Four simple steps">Quatre étapes simples</h2></div></div>
-        <div id="steps"></div>
-      </div>
-      <div>
-        <div class="about-card">
-          <div class="sec-kicker" style="color:var(--lime)" data-en="About me">À propos</div>
-          <h3 data-en="Hi, I'm Enjedy.">Bonjour, je suis Enjedy.</h3>
-          <p data-en="I'm a web & mobile developer and video editor based in Madagascar. I like building things that are <strong>useful, fast and easy to use</strong> — for local businesses and international clients alike. I work in French and English, and I keep things simple: a clear quote, regular updates, and a result you can actually use.">Je suis développeur web &amp; mobile et monteur vidéo basé à Madagascar. J’aime créer des choses <strong>utiles, rapides et faciles à utiliser</strong> — pour les entreprises locales comme pour les clients à l’international. Je travaille en français et en anglais, et je fais simple : un devis clair, des nouvelles régulières et un résultat que vous pouvez vraiment utiliser.</p>
+  <section id="apropos">
+    <div class="wrap">
+      <div class="two-col">
+        <div class="reveal">
+          <div class="sec-kicker" data-en="How it works">Comment ça se passe</div>
+          <h2 style="font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:800;margin:10px 0 30px" data-en="Simple, step by step">Simple, étape par étape</h2>
+          <div class="steps" id="steps"></div>
+        </div>
+        <div class="about-card reveal">
+          <h3 data-en="About me">À propos de moi</h3>
+          <p>
+            <span data-en="I am">Je suis</span> <strong>Razafiarivony Enjedy Falisoa</strong>,
+            <span data-en="a web &amp; mobile developer and video editor based in Madagascar. I help businesses, shops and creators get online with fast, modern tools that work perfectly on phones — where most of your customers are.">développeur web &amp; mobile et monteur vidéo basé à Madagascar. J’aide les entreprises, boutiques et créateurs à passer en ligne avec des outils rapides et modernes, parfaits sur téléphone — là où se trouvent la plupart de vos clients.</span>
+          </p>
+          <p data-en="Working in French and English, I can serve clients in Madagascar and abroad.">Je travaille en français et en anglais, pour des clients à Madagascar comme à l’étranger.</p>
           <div class="edu">
-            <b data-en="Computer Science engineering student">Étudiant en génie informatique</b>
-            <span data-en="Backend · Frontend · Mobile · Video">Backend · Frontend · Mobile · Vidéo</span>
+            <div>
+              <b data-en="Software engineering student — ISPM">Étudiant en génie logiciel — ISPM</b>
+              <span data-en="Web, mobile and software development">Développement web, mobile et logiciel</span>
+            </div>
+            <div>
+              <b data-en="English studies — University of Antananarivo">Études anglophones — Université d’Antananarivo</b>
+              <span data-en="Comfortable working with international clients">À l’aise avec les clients internationaux</span>
+            </div>
           </div>
         </div>
-        <div class="skill-group" style="margin-top:18px">
-          <h4 data-en="Tools & skills">Outils &amp; compétences</h4>
-          <div class="chips" id="skills"></div>
-        </div>
+      </div>
+
+      <div class="skills reveal">
+        <h3 data-en="My toolbox">Ma boîte à outils</h3>
+        <div class="skill-groups" id="skill-groups"></div>
       </div>
     </div>
   </section>
 
   <!-- ============ FAQ ============ -->
-  <section class="section faq-sec" id="faq">
-    <div class="wrap faq-grid">
-      <div class="sec-head" style="margin:0;align-content:start">
-        <div><div class="sec-kicker" data-en="FAQ">Questions fréquentes</div><h2 data-en="Good to know">Bon à savoir</h2><p data-en="Still have a question? Just write to me — I reply on WhatsApp, e-mail and Instagram.">Une question ? Écrivez-moi simplement — je réponds sur WhatsApp, e-mail et Instagram.</p></div>
+  <section id="faq" class="faq-sec">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="sec-kicker">FAQ</div>
+        <h2 data-en="Questions clients ask me">Les questions que les clients me posent</h2>
       </div>
-      <div id="faq"></div>
+      <div class="faq-list" id="faq-list"></div>
     </div>
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section class="section" id="contact">
-    <div class="wrap">
-      <div class="sec-head"><div><div class="sec-kicker" data-en="Contact">Contact</div><h2 data-en="Let's start your project">Parlons de votre projet</h2></div><p data-en="Fill in the form or use a direct button — either way, I get your request and reply with a free, no-obligation quote.">Remplissez le formulaire ou utilisez un bouton direct — dans tous les cas, je reçois votre demande et vous réponds avec un devis gratuit et sans engagement.</p></div>
-      <div class="contact-grid">
-        <div class="contact-card">
-          <h3 data-en="Tell me about your project">Parlez-moi de votre projet</h3>
-          <p class="lead" data-en="I prepare the message for you — you just review and send.">Je prépare le message pour vous — vous n’avez plus qu’à le vérifier et l’envoyer.</p>
-          <form id="quoteForm">
-            <div class="form-row">
-              <div><label for="fName" data-en="Your name">Votre nom</label><input id="fName" required placeholder="..." /></div>
-              <div><label for="fService" data-en="Service">Service</label><select id="fService"></select></div>
-            </div>
-            <div class="form-row">
-              <div><label for="fBudget" data-en="Indicative budget">Budget indicatif</label><select id="fBudget"></select></div>
-              <div><label for="fDeadline" data-en="Desired timeline">Délai souhaité</label><select id="fDeadline"></select></div>
-            </div>
-            <label for="fProject" style="margin-top:14px" data-en="Your project">Votre projet</label>
-            <textarea id="fProject" required placeholder="..."></textarea>
-            <div class="form-actions">
-              <button class="btn btn-primary" type="button" id="waBtn">WhatsApp</button>
-              <button class="btn btn-outline" type="button" id="mailBtn">E-mail</button>
-              <button class="btn btn-outline" type="button" id="copyBtn" data-en="Copy message">Copier le message</button>
-            </div>
-          </form>
-        </div>
-        <div class="contact-card">
-          <h3 data-en="Or contact me directly">Ou contactez-moi directement</h3>
-          <p class="lead" data-en="Pick what's easiest for you. French or English, both work.">Choisissez ce qui vous arrange. Français ou anglais, les deux conviennent.</p>
-          <div class="direct">
-            <a class="wa-link direct-btn" href="https://wa.me/261352026365?text=Bonjour%20Enjedy%2C%20je%20viens%20de%20votre%20portfolio%20et%20je%20cherche%20un%20d%C3%A9veloppeur%20pour..." target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>
-              <span><b>WhatsApp</b><small>+261 35 202 6365</small></span>
-            </a>
-            <a class="direct-btn" href="mailto:falisoaenjedy@gmail.com">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
-              <span><b>E-mail</b><small>falisoaenjedy@gmail.com</small></span>
-            </a>
-            <a class="direct-btn" href="https://www.instagram.com/razenjedy/" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-              <span><b>Instagram</b><small>@razenjedy</small></span>
-            </a>
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div class="reveal">
+        <div class="sec-kicker" data-en="Contact">Contact</div>
+        <h2 style="font-size:clamp(1.8rem,3.8vw,2.6rem);font-weight:800;margin-top:10px" data-en="Tell me about your project">Parlez-moi de votre projet</h2>
+        <p style="color:var(--muted);margin-top:14px;font-size:1.05rem" data-en="Describe what you need in a few lines. I reply with questions if needed, then a clear, free quote — no commitment.">Décrivez votre besoin en quelques lignes. Je vous réponds avec des questions si nécessaire, puis un devis clair et gratuit — sans engagement.</p>
+        <div class="contact-direct">
+          <a class="direct-btn wa-link" href="https://wa.me/261352026365?text=Bonjour%20Enjedy%2C%20je%20viens%20de%20votre%20portfolio%20et%20je%20cherche%20un%20d%C3%A9veloppeur%20pour..." target="_blank" rel="noopener">
+            <span class="ic wa-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></span>
+            <span><b>WhatsApp · +261 35 202 6365</b><span data-en="Fastest reply — message already prepared">Réponse la plus rapide — message déjà préparé</span></span>
+            <span class="arrow">→</span>
+          </a>
+          <a class="direct-btn" href="mailto:falisoaenjedy@gmail.com">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg></span>
+            <span><b>falisoaenjedy@gmail.com</b><span data-en="Email — best for project details">E-mail — idéal pour détailler votre projet</span></span>
+            <span class="arrow">→</span>
+          </a>
+          <a class="direct-btn" href="https://www.instagram.com/razenjedy/" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></span>
+            <span><b>Instagram · @razenjedy</b><span data-en="Direct message — quick questions">Message direct — questions rapides</span></span>
+            <span class="arrow">→</span>
+          </a>
+          <div class="direct-btn" aria-label="Facebook Enjedy Fl">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4.5h-3c-2.2 0-4 1.8-4 4V11H7v3.5h3V21h3.5v-6.5h3l.5-3.5h-3.5V8.7c0-.4.3-.7.5-.7z"/></svg></span>
+            <span><b>Facebook · Enjedy Fl</b><span data-en="Find me by this name on Facebook">Retrouvez-moi sous ce nom sur Facebook</span></span>
           </div>
         </div>
+      </div>
+
+      <div class="form-card reveal">
+        <h3 data-en="Prepare your message">Préparez votre message</h3>
+        <p class="sub" data-en="Fill this in: it builds a ready-to-send email with everything I need for your quote.">Remplissez ce formulaire : il prépare un e-mail prêt à envoyer avec tout ce qu’il me faut pour votre devis.</p>
+        <form id="quote-form">
+          <div class="form-row">
+            <div class="field">
+              <label for="f-name" data-en="Your name">Votre nom</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="f-service" data-en="Service needed">Service souhaité</label>
+              <select id="f-service" name="service"></select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="f-budget" data-en="Indicative budget">Budget indicatif</label>
+              <select id="f-budget" name="budget"></select>
+            </div>
+            <div class="field">
+              <label for="f-deadline" data-en="Desired timeline">Délai souhaité</label>
+              <select id="f-deadline" name="deadline"></select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-message" data-en="Your project in a few lines">Votre projet en quelques lignes</label>
+            <textarea id="f-message" name="message" required></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-en="Send by email →">Envoyer par e-mail →</button>
+            <button type="button" class="btn btn-outline" id="copy-btn" data-en="Copy the message">Copier le message</button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          <p class="form-note" data-en="The copy button is handy if you prefer sending it on Instagram or Facebook instead.">Le bouton « Copier » est pratique si vous préférez envoyer le message sur Instagram ou Facebook.</p>
+        </form>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap foot-in">
-    <span>© <span id="year"></span> Enjedy Falisoa — <span data-en="Web & mobile developer, Madagascar">Développeur web &amp; mobile, Madagascar</span></span>
-    <span data-en="Built with care · FR / EN">Fait avec soin · FR / EN</span>
+  <div class="wrap footer-in">
+    <div>
+      <div class="fbrand">Enjedy Falisoa</div>
+      <div data-en="Web &amp; mobile developer · Video editor · Madagascar">Développeur web &amp; mobile · Monteur vidéo · Madagascar</div>
+    </div>
+    <div class="flinks">
+      <a href="#services" data-en="Services">Services</a>
+      <a href="#realisations" data-en="Work">Réalisations</a>
+      <a href="mailto:falisoaenjedy@gmail.com">falisoaenjedy@gmail.com</a>
+      <a class="wa-link" href="https://wa.me/261352026365?text=Bonjour%20Enjedy%2C%20je%20viens%20de%20votre%20portfolio%20et%20je%20cherche%20un%20d%C3%A9veloppeur%20pour..." target="_blank" rel="noopener">WhatsApp +261 35 202 6365</a>
+      <a href="https://www.instagram.com/razenjedy/" target="_blank" rel="noopener">Instagram @razenjedy</a>
+    </div>
   </div>
 </footer>
 
+<div class="mobile-cta">
+  <a class="btn btn-outline" href="#services" data-en="Services &amp; prices">Services &amp; prix</a>
+  <a class="btn btn-primary" href="#contact" data-en="Free quote →">Devis gratuit →</a>
+</div>
 <a class="wa-float wa-link" href="https://wa.me/261352026365?text=Bonjour%20Enjedy%2C%20je%20viens%20de%20votre%20portfolio%20et%20je%20cherche%20un%20d%C3%A9veloppeur%20pour..." target="_blank" rel="noopener" aria-label="WhatsApp +261 35 202 6365"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg></a>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
 (function(){
@@ -502,12 +666,12 @@ var ICONS = {
 
 var SERVICES = [
   { id:"site", icon:"monitor", featured:true,
-    flag:{fr:"Dès 20 $",en:"From $20"},
+    flag:{fr:"Dès 50 000 Ar",en:"From 50,000 Ar"},
     title:{fr:"Création de site web",en:"Website creation"},
     desc:{fr:"Un site vitrine professionnel qui présente votre activité et pousse vos visiteurs à vous contacter — parfait sur téléphone, tablette et ordinateur.",en:"A professional showcase website that presents your business and turns visitors into enquiries — perfect on phone, tablet and computer."},
     points:{fr:["Design moderne et responsive","Bouton d’appel / WhatsApp / e-mail bien visible","Référencement de base (Google)","Mise en ligne et explications incluses"],
             en:["Modern, responsive design","Clear call / WhatsApp / email buttons","Basic SEO so Google finds you","Launch and handover guidance included"]},
-    priceLabel:{fr:"À partir de",en:"Starting at"}, price:{fr:"20 $",en:"$20"}, small:false },
+    priceLabel:{fr:"À partir de",en:"Starting at"}, price:{fr:"50 000 Ar",en:"50,000 Ar"}, small:false },
   { id:"shop", icon:"cart",
     title:{fr:"Boutique en ligne",en:"Online shop"},
     desc:{fr:"Vendez vos produits en ligne avec un catalogue clair, des fiches produits soignées et des commandes simples pour vos clients.",en:"Sell your products online with a clear catalogue, polished product pages and an easy ordering flow for your customers."},
@@ -579,7 +743,7 @@ var STEPS = [
   { t:{fr:"Vous me décrivez votre projet",en:"You describe your project"},
     d:{fr:"Par WhatsApp, e-mail ou Instagram, en quelques lignes : votre activité, ce que vous voulez, vos délais. Le formulaire ci-dessous prépare le message pour vous.",en:"On WhatsApp, by email or Instagram, in a few lines: your business, what you need, your timeline. The form below prepares the message for you."} },
   { t:{fr:"Vous recevez un devis gratuit",en:"You receive a free quote"},
-    d:{fr:"Un prix clair et ce qui est inclus, sans engagement. Pour un site web, comptez à partir de 20 $ selon vos besoins.",en:"A clear price and what is included, with no commitment. Websites start at $20 depending on your needs."} },
+    d:{fr:"Un prix clair et ce qui est inclus, sans engagement. Pour un site web, comptez à partir de 50 000 Ar selon vos besoins.",en:"A clear price and what is included, with no commitment. Websites start at 50,000 Ar depending on your needs."} },
   { t:{fr:"Je crée, vous validez",en:"I build, you review"},
     d:{fr:"Je vous montre l’avancement et j’ajuste selon vos retours, jusqu’à un résultat qui vous ressemble.",en:"I show you progress and adjust based on your feedback, until the result feels like you."} },
   { t:{fr:"Mise en ligne et accompagnement",en:"Launch and support"},
@@ -594,7 +758,7 @@ var SKILLS = [
 
 var FAQ = [
   { q:{fr:"Combien coûte un site web ?",en:"How much does a website cost?"},
-    a:{fr:"Un site web démarre à 20 $. Le prix final dépend de vos besoins (nombre de pages, boutique, fonctionnalités…). Vous recevez toujours un devis gratuit et détaillé avant de décider quoi que ce soit.",en:"A website starts at $20. The final price depends on your needs (number of pages, shop, features…). You always receive a free, detailed quote before deciding anything."} },
+    a:{fr:"Un site web démarre à 50 000 Ar. Le prix final dépend de vos besoins (nombre de pages, boutique, fonctionnalités…). Vous recevez toujours un devis gratuit et détaillé avant de décider quoi que ce soit.",en:"A website starts at 50,000 Ar. The final price depends on your needs (number of pages, shop, features…). You always receive a free, detailed quote before deciding anything."} },
   { q:{fr:"Je n’ai pas encore de textes ni de photos, c’est un problème ?",en:"I don't have texts or photos yet — is that a problem?"},
     a:{fr:"Non. Dites-moi simplement ce que vous vendez ou proposez : je vous aide à structurer le contenu et je peux démarrer avec des visuels d’illustration, que nous remplacerons par vos vraies photos quand vous les aurez.",en:"No. Just tell me what you sell or offer: I will help structure the content and can start with illustrative visuals, which we will replace with your real photos when you have them."} },
   { q:{fr:"Travaillez-vous avec des clients hors de Madagascar ?",en:"Do you work with clients outside Madagascar?"},
@@ -604,13 +768,13 @@ var FAQ = [
 ];
 
 var MARQUEE = {
-  fr:["Création de site web","Dès 20 $","Boutique en ligne","Application mobile","Montage TikTok · Reels · Shorts","Devis gratuit","Madagascar & à distance"],
-  en:["Website creation","From $20","Online shop","Mobile app","TikTok · Reels · Shorts editing","Free quote","Madagascar & remote"]
+  fr:["Création de site web","Dès 50 000 Ar","Boutique en ligne","Application mobile","Montage TikTok · Reels · Shorts","Devis gratuit","Madagascar & à distance"],
+  en:["Website creation","From 50,000 Ar","Online shop","Mobile app","TikTok · Reels · Shorts editing","Free quote","Madagascar & remote"]
 };
 
 var BUDGETS = {
-  fr:["À discuter","Moins de 20 $","20 – 60 $","60 – 200 $","Plus de 200 $"],
-  en:["To discuss","Under $20","$20 – $60","$60 – $200","Over $200"]
+  fr:["À discuter","Moins de 50 000 Ar","50 000 – 150 000 Ar","150 000 – 500 000 Ar","Plus de 500 000 Ar"],
+  en:["To discuss","Under 50,000 Ar","50,000 – 150,000 Ar","150,000 – 500,000 Ar","Over 500,000 Ar"]
 };
 var DEADLINES = {
   fr:["Pas urgent","Dans le mois","Dans 2 semaines","Le plus vite possible"],
@@ -624,204 +788,306 @@ var STR = {
        subject:"Demande de devis — ", name:"Nom", service:"Service souhaité", budget:"Budget indicatif",
        deadline:"Délai souhaité", project:"Mon projet", hello:"Bonjour Enjedy,",
        likeProject:"Bonjour Enjedy, j’ai vu votre réalisation « {title} » et je voudrais quelque chose de similaire pour mon projet. Voici mon besoin : ",
-       title:"Enjedy Falisoa — Développeur web & mobile à Madagascar | Sites dès 20 $" },
+       title:"Enjedy Falisoa — Développeur web & mobile à Madagascar | Sites dès 50 000 Ar" },
   en:{ want:"I want something like this", newBadge:"New", chooseService:"Choose this service →",
        copied:"Message copied! Paste it into Instagram, Facebook or your email.",
-       copyFail:"Can't copy here — please use the email button.",
-       subject:"Quote request — ", name:"Name", service:"Service", budget:"Indicative budget",
-       deadline:"Timeline", project:"My project", hello:"Hi Enjedy,",
-       likeProject:"Hi Enjedy, I saw your project “{title}” and would like something similar for my project. Here's what I need: ",
-       title:"Enjedy Falisoa — Web & mobile developer in Madagascar | Websites from $20" }
+       copyFail:"Copy is not available here: please use the email button.",
+       subject:"Quote request — ", name:"Name", service:"Service needed", budget:"Indicative budget",
+       deadline:"Desired timeline", project:"My project", hello:"Hello Enjedy,",
+       likeProject:"Hello Enjedy, I saw your project “{title}” and I would like something similar for my project. Here is what I need: ",
+       title:"Enjedy Falisoa — Web & mobile developer in Madagascar | Websites from 50,000 Ar" }
 };
 
 /* ---------------- helpers ---------------- */
-function $(s, root){ return (root||document).querySelector(s); }
-function el(tag, cls, html){ var n=document.createElement(tag); if(cls)n.className=cls; if(html!=null)n.innerHTML=html; return n; }
-function txt(value){ var v = value && value[lang] !== undefined ? value[lang] : value; return v; }
-
-/* ---------------- language ---------------- */
-function applyStaticTranslations(){
-  document.documentElement.lang = lang;
-  document.title = STR[lang].title;
-  var nodes = document.querySelectorAll('[data-en]');
-  for(var i=0;i<nodes.length;i++){
-    var n = nodes[i];
-    if(!n.dataset.fr) n.dataset.fr = n.innerHTML;
-    n.innerHTML = lang==='en' ? n.dataset.en : n.dataset.fr;
-  }
-  var wa = document.querySelectorAll('.wa-link');
-  for(var j=0;j<wa.length;j++){
-    var pre = lang==='en'
-      ? 'Hi%20Enjedy%2C%20I%20found%20your%20portfolio%20and%20I%20need%20a%20developer%20for...'
-      : 'Bonjour%20Enjedy%2C%20je%20viens%20de%20votre%20portfolio%20et%20je%20cherche%20un%20d%C3%A9veloppeur%20pour...';
-    var href = wa[j].getAttribute('href')||'';
-    wa[j].setAttribute('href', href.replace(/text=[^&]*/, 'text='+pre));
-  }
-}
-function setLang(next){
-  if(next===lang) return;
-  lang=next;
-  document.querySelectorAll('.lang-toggle button').forEach(function(b){
-    b.setAttribute('aria-pressed', String(b.dataset.lang===lang));
-  });
-  applyStaticTranslations();
-  renderAll();
-}
-document.querySelectorAll('.lang-toggle button').forEach(function(b){
-  b.addEventListener('click', function(){ setLang(b.dataset.lang); });
-});
+function el(html){ var d=document.createElement("div"); d.innerHTML=html; return d.firstElementChild; }
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
 
 /* ---------------- renderers ---------------- */
 function renderMarquee(){
-  var box=$('#marquee'); box.innerHTML='';
-  var items=MARQUEE[lang].concat(MARQUEE[lang]);
-  items.forEach(function(t){ box.appendChild(el('span','',t)); });
+  var track=document.getElementById("marquee-track");
+  var items=MARQUEE[lang].map(function(t){return "<span>"+esc(t)+"</span>";}).join("");
+  track.innerHTML=items+items;
 }
+
 function renderServices(){
-  var box=$('#servicesGrid'); box.innerHTML='';
+  var grid=document.getElementById("services-grid"); grid.innerHTML="";
   SERVICES.forEach(function(s){
-    var card=el('article','service'+(s.featured?' featured':''));
-    if(s.flag) card.appendChild(el('span','flag',txt(s.flag)));
-    card.appendChild(el('div','service-icon',ICONS[s.icon]));
-    card.appendChild(el('h3','',txt(s.title)));
-    card.appendChild(el('p','desc',txt(s.desc)));
-    var ul=el('ul');
-    txt(s.points).forEach(function(p){ var li=el('li','',ICONS.check+'<span>'+p+'</span>'); ul.appendChild(li); });
-    card.appendChild(ul);
-    var price=el('div','service-price','<span class="from">'+txt(s.priceLabel)+'</span><span class="amount'+(s.small?' small':'')+'">'+txt(s.price)+'</span>');
-    card.appendChild(price);
-    box.appendChild(card);
+    var card=el(
+      '<article class="service reveal in'+(s.featured?" featured":"")+'">'+
+      (s.flag?'<span class="flag">'+esc(s.flag[lang])+"</span>":"")+
+      '<div class="service-icon">'+ICONS[s.icon]+"</div>"+
+      "<h3>"+esc(s.title[lang])+"</h3>"+
+      '<p class="desc">'+esc(s.desc[lang])+"</p>"+
+      "<ul>"+s.points[lang].map(function(p){return "<li>"+ICONS.check+"<span>"+esc(p)+"</span></li>";}).join("")+"</ul>"+
+      '<div class="service-foot"><div class="service-price"><span class="from">'+esc(s.priceLabel[lang])+'</span>'+
+      '<span class="amount'+(s.small?" small":"")+'">'+esc(s.price[lang])+"</span></div>"+
+      '<button type="button" class="btn '+(s.featured?"btn-primary":"btn-outline")+'" data-service="'+s.id+'">'+esc(STR[lang].chooseService)+"</button></div>"+
+      "</article>");
+    card.querySelector("button").addEventListener("click",function(){ pickService(s.id,""); });
+    grid.appendChild(card);
   });
 }
-var activeCategory='all';
+
+var activeFilter="all";
 function renderFilters(){
-  var box=$('#filters'); box.innerHTML='';
+  var box=document.getElementById("filters"); box.innerHTML="";
   CATEGORIES.forEach(function(c){
-    var b=el('button','filter-btn',txt(c));
-    b.type='button'; b.dataset.cat=c.id; b.setAttribute('aria-pressed', String(c.id===activeCategory));
-    b.addEventListener('click',function(){ activeCategory=c.id; renderFilters(); renderProjects(); });
+    var b=el('<button type="button" class="filter-btn" aria-pressed="'+(c.id===activeFilter)+'">'+esc(c[lang])+"</button>");
+    b.addEventListener("click",function(){ activeFilter=c.id; renderFilters(); applyFilter(); });
     box.appendChild(b);
   });
 }
-function renderProjects(){
-  var box=$('#projectsGrid'); box.innerHTML='';
-  PROJECTS.forEach(function(p){
-    if(activeCategory!=='all' && p.cats.indexOf(activeCategory)<0) return;
-    var card=el('article','project');
-    var art=el('div','art '+p.art,'<span>'+p.label+'</span>');
-    if(p.isNew) art.appendChild(el('span','art-new',STR[lang].newBadge));
-    if(p.year) art.appendChild(el('span','art-year',p.year));
-    card.appendChild(art);
-    var body=el('div','project-body');
-    body.appendChild(el('div','project-cat',txt(p.cat)));
-    body.appendChild(el('h3','',txt(p.title)));
-    body.appendChild(el('p','desc',txt(p.desc)));
-    var tags=el('div','tags'); p.tags.forEach(function(t){ tags.appendChild(el('span','tag',t)); }); body.appendChild(tags);
-    var btn=el('button','want-btn','→ '+STR[lang].want); btn.type='button';
-    btn.addEventListener('click',function(){ prefillInterest(p); $('#contact').scrollIntoView({behavior:'smooth'}); });
-    body.appendChild(btn);
-    card.appendChild(body);
-    box.appendChild(card);
+function applyFilter(){
+  document.querySelectorAll(".project").forEach(function(card){
+    var cats=card.getAttribute("data-cats").split(" ");
+    card.classList.toggle("hide", activeFilter!=="all" && cats.indexOf(activeFilter)===-1);
   });
 }
+function renderProjects(){
+  var grid=document.getElementById("projects-grid"); grid.innerHTML="";
+  PROJECTS.forEach(function(p){
+    var card=el(
+      '<article class="project reveal in" data-cats="'+p.cats.join(" ")+'">'+
+      '<div class="art '+p.art+'">'+
+      (p.isNew?'<span class="art-new">'+esc(STR[lang].newBadge)+"</span>":"")+
+      (p.year?'<span class="art-year">'+esc(p.year)+"</span>":"")+
+      '<span class="art-label">'+esc(p.label)+"</span></div>"+
+      '<div class="project-body"><div class="project-cat">'+esc(p.cat[lang])+"</div>"+
+      "<h3>"+esc(p.title[lang])+"</h3>"+
+      '<p class="desc">'+esc(p.desc[lang])+"</p>"+
+      '<div class="tags">'+p.tags.map(function(t){return '<span class="tag">'+esc(t)+"</span>";}).join("")+"</div>"+
+      '<div class="want"><button type="button">'+esc(STR[lang].want)+" <span>→</span></button></div>"+
+      "</div></article>");
+    card.querySelector(".want button").addEventListener("click",function(){
+      pickService(p.service, STR[lang].likeProject.replace("{title}",p.title[lang]));
+    });
+    grid.appendChild(card);
+  });
+  applyFilter();
+}
+
 function renderSteps(){
-  var box=$('#steps'); box.innerHTML='';
+  var box=document.getElementById("steps"); box.innerHTML="";
   STEPS.forEach(function(s,i){
-    var row=el('div','step','<div class="step-num">'+(i+1)+'</div><div><h4>'+txt(s.t)+'</h4><p>'+txt(s.d)+'</p></div>');
-    box.appendChild(row);
+    box.appendChild(el('<div class="step"><span class="step-num">'+(i+1)+'</span><div><h3>'+esc(s.t[lang])+"</h3><p>"+esc(s.d[lang])+"</p></div></div>"));
   });
 }
 function renderSkills(){
-  var box=$('#skills'); box.innerHTML='';
+  var box=document.getElementById("skill-groups"); box.innerHTML="";
   SKILLS.forEach(function(g){
-    box.appendChild(el('h4','',txt(g.h)));
-    var wrap=el('div','chips');
-    txt(g.items).forEach(function(i){ wrap.appendChild(el('span','chip',i)); });
-    box.appendChild(wrap);
+    var items=Array.isArray(g.items)?g.items:g.items[lang];
+    box.appendChild(el('<div class="skill-group"><h4>'+esc(g.h[lang])+'</h4><div class="chips">'+
+      items.map(function(i){return '<span class="chip">'+esc(i)+"</span>";}).join("")+"</div></div>"));
   });
 }
 function renderFaq(){
-  var box=$('#faq'); box.innerHTML='';
-  FAQ.forEach(function(f){
-    var d=el('details','','<summary>'+txt(f.q)+'</summary><p>'+txt(f.a)+'</p>');
+  var box=document.getElementById("faq-list"); box.innerHTML="";
+  FAQ.forEach(function(f,i){
+    var d=el("<details"+(i===0?" open":"")+"><summary>"+esc(f.q[lang])+"</summary><p>"+esc(f.a[lang])+"</p></details>");
     box.appendChild(d);
   });
 }
-function renderFormOptions(){
-  var service=$('#fService'), budget=$('#fBudget'), deadline=$('#fDeadline');
-  var keepService=service.value, keepBudget=budget.value, keepDeadline=deadline.value;
-  service.innerHTML=''; budget.innerHTML=''; deadline.innerHTML='';
-  SERVICES.forEach(function(s){ var o=el('option','',txt(s.title)); o.value=s.id; service.appendChild(o); });
-  BUDGETS[lang].forEach(function(b,i){ var o=el('option','',b); o.value=i; budget.appendChild(o); });
-  DEADLINES[lang].forEach(function(d,i){ var o=el('option','',d); o.value=i; deadline.appendChild(o); });
-  if(keepService) service.value=keepService;
-  if(keepBudget) budget.value=keepBudget;
-  if(keepDeadline) deadline.value=keepDeadline;
+
+function fillSelect(id, options, values){
+  var sel=document.getElementById(id);
+  var prev=sel.selectedIndex;
+  sel.innerHTML="";
+  options.forEach(function(o,i){
+    var opt=document.createElement("option");
+    opt.textContent=o; opt.value=values?values[i]:o;
+    sel.appendChild(opt);
+  });
+  if(prev>=0 && prev<options.length) sel.selectedIndex=prev;
 }
-function renderCounters(){
-  document.querySelectorAll('.count').forEach(function(n){
-    if(n.dataset.done) return;
-    n.dataset.done='1';
-    var target=parseInt(n.dataset.count,10), start=null, dur=900;
-    function tick(ts){ if(!start)start=ts; var p=Math.min((ts-start)/dur,1); n.textContent=Math.floor(target*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(tick); else n.textContent=target; }
-    requestAnimationFrame(tick);
+function renderFormOptions(){
+  fillSelect("f-service", SERVICES.map(function(s){return s.title[lang];}), SERVICES.map(function(s){return s.id;}));
+  fillSelect("f-budget", BUDGETS[lang]);
+  fillSelect("f-deadline", DEADLINES[lang]);
+}
+
+function pickService(serviceId, prefill){
+  var sel=document.getElementById("f-service");
+  for(var i=0;i<sel.options.length;i++){ if(sel.options[i].value===serviceId){ sel.selectedIndex=i; break; } }
+  if(prefill){
+    var msg=document.getElementById("f-message");
+    if(!msg.value.trim() || msg.getAttribute("data-prefilled")==="1"){ msg.value=prefill; msg.setAttribute("data-prefilled","1"); }
+  }
+  document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+  setTimeout(function(){ document.getElementById("f-name").focus({preventScroll:true}); },650);
+}
+
+/* ---------------- language ---------------- */
+function applyStaticLang(){
+  document.querySelectorAll("[data-en]").forEach(function(node){
+    if(node.dataset.fr===undefined) node.dataset.fr=node.textContent;
+    node.textContent = lang==="en" ? node.dataset.en : node.dataset.fr;
+  });
+  document.documentElement.lang=lang;
+  document.title=STR[lang].title;
+  document.getElementById("lang-fr").setAttribute("aria-pressed", lang==="fr"?"true":"false");
+  document.getElementById("lang-en").setAttribute("aria-pressed", lang==="en"?"true":"false");
+  var waMsg = lang==="en"
+    ? "Hello Enjedy, I found you through your portfolio and I'm looking for a developer for..."
+    : "Bonjour Enjedy, je viens de votre portfolio et je cherche un développeur pour...";
+  document.querySelectorAll(".wa-link").forEach(function(a){
+    a.href = "https://wa.me/261352026365?text=" + encodeURIComponent(waMsg);
   });
 }
-function renderAll(){ renderMarquee(); renderServices(); renderFilters(); renderProjects(); renderSteps(); renderSkills(); renderFaq(); renderFormOptions(); }
+function renderAll(){
+  applyStaticLang(); renderMarquee(); renderServices(); renderFilters();
+  renderProjects(); renderSteps(); renderSkills(); renderFaq(); renderFormOptions();
+}
+document.getElementById("lang-fr").addEventListener("click",function(){ if(lang!=="fr"){lang="fr";renderAll();} });
+document.getElementById("lang-en").addEventListener("click",function(){ if(lang!=="en"){lang="en";renderAll();} });
 
-/* ---------------- form actions ---------------- */
+/* ---------------- counters ---------------- */
+function animateCount(node){
+  var target=parseInt(node.getAttribute("data-count"),10);
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reduced){ node.textContent=target; return; }
+  var start=null, dur=1000;
+  function tick(ts){
+    if(!start) start=ts;
+    var p=Math.min((ts-start)/dur,1);
+    var eased=1-Math.pow(1-p,3);
+    node.textContent=Math.round(target*eased);
+    if(p<1) requestAnimationFrame(tick); else node.textContent=target;
+  }
+  requestAnimationFrame(tick);
+}
+document.querySelectorAll(".count").forEach(animateCount);
+
+/* ---------------- reveal on scroll ---------------- */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } });
+  },{threshold:.12});
+  document.querySelectorAll(".reveal").forEach(function(n){ io.observe(n); });
+}else{
+  document.querySelectorAll(".reveal").forEach(function(n){ n.classList.add("in"); });
+}
+
+/* ---------------- form ---------------- */
 function buildMessage(){
-  var s=STR[lang];
-  var name=$('#fName').value.trim()||'-';
-  var service=$('#fService'); var serviceName=service.options[service.selectedIndex]?service.options[service.selectedIndex].text:'-';
-  var budget=$('#fBudget'); var budgetName=budget.options[budget.selectedIndex]?budget.options[budget.selectedIndex].text:'-';
-  var deadline=$('#fDeadline'); var deadlineName=deadline.options[deadline.selectedIndex]?deadline.options[deadline.selectedIndex].text:'-';
-  var project=$('#fProject').value.trim()||'-';
-  return [s.hello, '', s.name+': '+name, s.service+': '+serviceName, s.budget+': '+budgetName, s.deadline+': '+deadlineName, '', s.project+':', project].join('\n');
+  var name=document.getElementById("f-name").value.trim();
+  var serviceSel=document.getElementById("f-service");
+  var service=serviceSel.options[serviceSel.selectedIndex].textContent;
+  var budget=document.getElementById("f-budget").value;
+  var deadline=document.getElementById("f-deadline").value;
+  var message=document.getElementById("f-message").value.trim();
+  var lines=[STR[lang].hello,"",
+    STR[lang].name+" : "+name,
+    STR[lang].service+" : "+service,
+    STR[lang].budget+" : "+budget,
+    STR[lang].deadline+" : "+deadline,"",
+    STR[lang].project+" :",
+    message];
+  return { subject:STR[lang].subject+service+(name?" — "+name:""), body:lines.join("\n") };
 }
-function prefillInterest(p){
-  var service=$('#fService'); if(service) service.value=p.service||'site';
-  var ta=$('#fProject');
-  var msg=STR[lang].likeProject.replace('{title}', txt(p.title));
-  if(ta && !ta.value.trim()) ta.value=msg;
-}
-function toast(msg){
-  var t=$('#toast'); t.textContent=msg; t.classList.add('show');
-  clearTimeout(toast._t); toast._t=setTimeout(function(){ t.classList.remove('show'); },2600);
-}
-$('#waBtn').addEventListener('click',function(){
-  var msg=buildMessage();
-  window.open('https://wa.me/261352026365?text='+encodeURIComponent(msg),'_blank','noopener');
+document.getElementById("quote-form").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var m=buildMessage();
+  var a=document.createElement("a");
+  a.href="mailto:falisoaenjedy@gmail.com?subject="+encodeURIComponent(m.subject)+"&body="+encodeURIComponent(m.body);
+  document.body.appendChild(a); a.click(); document.body.removeChild(a);
 });
-$('#mailBtn').addEventListener('click',function(){
-  var msg=buildMessage();
-  window.location.href='mailto:falisoaenjedy@gmail.com?subject='+encodeURIComponent(STR[lang].subject+($('#fName').value||''))+'&body='+encodeURIComponent(msg);
-});
-$('#copyBtn').addEventListener('click',function(){
-  var msg=buildMessage();
+document.getElementById("copy-btn").addEventListener("click",function(){
+  var m=buildMessage();
+  var text=m.subject+"\n\n"+m.body;
+  var feedback=document.getElementById("copy-feedback");
+  function done(ok){ feedback.textContent=ok?STR[lang].copied:STR[lang].copyFail; }
   if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(msg).then(function(){ toast(STR[lang].copied); },function(){ toast(STR[lang].copyFail); });
-  } else { toast(STR[lang].copyFail); }
+    navigator.clipboard.writeText(text).then(function(){done(true);},function(){fallback();});
+  }else fallback();
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=text; ta.style.position="fixed"; ta.style.opacity="0";
+    document.body.appendChild(ta); ta.select();
+    var ok=false;
+    try{ ok=document.execCommand("copy"); }catch(e){ ok=false; }
+    document.body.removeChild(ta); done(ok);
+  }
 });
 
-/* ---------------- init ---------------- */
-$('#year').textContent=new Date().getFullYear();
-applyStaticTranslations();
 renderAll();
-renderCounters();
 })();
 </script>
-
 <script>
-/* Progressive enhancement: reveal on scroll */
+/* =====================================================================
+   NOTIFICATION TELEGRAM — visite du portfolio
+   ---------------------------------------------------------------------
+   ⚠️ NE JAMAIS mettre le token Telegram dans ce fichier : il serait
+   visible par tout le monde.
+   Le token doit rester secret dans un petit Cloudflare Worker gratuit
+   qui reçoit l'événement ci-dessous et envoie le message Telegram.
+
+   👉 À REMPLIR PLUS TARD : collez ici l'URL de votre Worker, par ex.
+      const NOTIFY_ENDPOINT = "https://portfolio-notify.votre-compte.workers.dev";
+   Tant que cette constante est vide (""), rien n'est envoyé et le
+   site fonctionne normalement.
+   ===================================================================== */
+const NOTIFY_ENDPOINT = "https://enjedy.falisoaenjedy.workers.dev/";
+
 (function(){
-  var items=document.querySelectorAll('.service,.project,.step,.skill-group,.contact-card,details');
-  if(!('IntersectionObserver' in window)) return;
-  items.forEach(function(n){ n.style.opacity='0'; n.style.transform='translateY(14px)'; n.style.transition='opacity .45s ease, transform .45s ease'; });
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ if(e.isIntersecting){ e.target.style.opacity='1'; e.target.style.transform='none'; io.unobserve(e.target); } });
-  },{threshold:.12});
-  items.forEach(function(n){ io.observe(n); });
+  "use strict";
+  if(!NOTIFY_ENDPOINT) return; /* pas encore configuré : on ne fait rien */
+
+  function deviceType(){
+    var ua = navigator.userAgent || "";
+    if(/Android|iPhone|iPad|iPod|Mobile/i.test(ua)) return "mobile";
+    return window.innerWidth <= 820 ? "mobile" : "ordinateur";
+  }
+  function payload(eventType, extra){
+    var now = new Date();
+    var data = {
+      event: eventType,                                   /* "visit" ou "contact_click" */
+      page: document.title + " (" + window.location.pathname + ")",
+      referrer: document.referrer || "accès direct",
+      language: navigator.language || "",
+      device: deviceType(),
+      datetime: now.toISOString(),
+      localTime: now.toLocaleString()
+    };
+    if(extra) for(var k in extra) data[k] = extra[k];
+    return data;
+  }
+  function send(eventType, extra){
+    try{
+      var body = JSON.stringify(payload(eventType, extra));
+      if(navigator.sendBeacon){
+        var ok = navigator.sendBeacon(NOTIFY_ENDPOINT, new Blob([body], {type:"application/json"}));
+        if(ok) return;
+      }
+      fetch(NOTIFY_ENDPOINT, {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body:body,
+        keepalive:true,
+        mode:"cors"
+      }).catch(function(){ /* erreurs ignorées silencieusement */ });
+    }catch(e){ /* ne jamais casser le site */ }
+  }
+
+  /* 1) Une seule notification de visite par session */
+  try{
+    if(!sessionStorage.getItem("portfolio_visit_notified")){
+      sessionStorage.setItem("portfolio_visit_notified","1");
+      send("visit");
+    }
+  }catch(e){ send("visit"); }
+
+  /* 2) Événement distinct au clic sur un bouton de contact */
+  document.addEventListener("click", function(ev){
+    if(!ev.target.closest) return;
+    var target = ev.target.closest(
+      'a[href^="mailto:"], a[href*="instagram.com"], a[href*="wa.me"], a[href="#contact"], #copy-btn, #quote-form button[type="submit"]'
+    );
+    if(!target) return;
+    send("contact_click", {
+      button: (target.textContent || "").trim().replace(/\s+/g," ").slice(0,80),
+      href: target.getAttribute("href") || ""
+    });
+  }, true);
 })();
 </script>
 </body>
